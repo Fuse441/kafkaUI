@@ -27,7 +27,7 @@
   },
   "dependencies": {},
   "devDependencies": {
-    "electron": "^36.5.0",
+    "electron": "^41.1.1",
     "electron-reloader": "^1.2.3",
     "@types/bun": "latest",
     "electron-builder": "^26.0.12"
